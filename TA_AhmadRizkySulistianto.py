@@ -1,6 +1,6 @@
 # KlasemenKu - Aplikasi Pencatat Hasil dan Klasemen Turnamen Otomatis
 # Tugas Akhir Praktikum Pemrograman Dasar
-# Cara menjalankan: python klasemenku.py
+# Cara menjalankan: python TA_AhmadRizkySulistianto.py
 
 import json
 import math
